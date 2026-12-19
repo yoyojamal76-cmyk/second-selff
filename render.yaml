@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: second-self
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ACCESS_TOKEN
+        generateValue: true
