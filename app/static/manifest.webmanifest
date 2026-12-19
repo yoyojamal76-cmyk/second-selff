@@ -1,0 +1,8 @@
+{
+  "name": "SECOND SELF",
+  "short_name": "SECOND SELF",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014"
+}
